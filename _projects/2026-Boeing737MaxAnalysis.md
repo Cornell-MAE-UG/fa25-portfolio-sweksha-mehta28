@@ -1,11 +1,9 @@
 ---
 layout: project
-title: Ethical Analysis of the Boeing 737 MAX
+title: Ethics of the Boeing 737 MAX
 description: Applying the Luegenbiehl framework to the 737 MAX, this essay analyzes how competing obligations to safety, employer, and public shaped decisions at Boeing. 
 image: /assets/images/737MAX.jpg
 ---
-![Photo of Boeing 737 MAX]({{ "/assets/images/737MAX.jpg" | relative_url }}){: .inline-image-l}
-
 Introduction
 Two 737 MAX crashes, Lion Air Flight 610 in October 2018 and Ethiopian Airlines Flight 302 in March 2019, killed 346 people and grounded the aircraft worldwide. Investigators traced both accidents to the Maneuvering Characteristics Augmentation System (MCAS), a flight-control function that repeatedly pushed the nose of the aircraft down based on a single angle-of-attack sensor. It is tempting to treat the incidents and casualites surrounding the MAX as a mere software bug. However, it is better understood and contextualized as a failure of the sociotechnical system around the software, who had authority to slow the program down, who was told what, and who had the power to say no throughout the process from testing to implementation and beyond.	
 
