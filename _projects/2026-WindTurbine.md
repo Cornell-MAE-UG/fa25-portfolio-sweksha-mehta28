@@ -3,7 +3,7 @@ layout: project
 title: Designing a Wind Turbine Blade 
 description: MAE 4272 - Fluids and Heat Transfer Laboratory, Cornell University, Fall 2026. Team - Sweksha Mehta, Maya Watts, Lucas Libshutz 
 technologies: [MATLAB, Fusion 360]
-image: /assets/images/bladetunnel.jpeg
+image: /assets/images/IMG_1427.jpeg
 ---
 **Project Overview**
 
