@@ -12,5 +12,4 @@ In addition to the optical system, I integrated Teensy and Arduino microcontroll
 
 This project gave me practical experience in optics, instrumentation, and automation, while exposing me to cutting-edge additive manufacturing technologies such as shadowgraphy and droplet generation. It also strengthened my ability to document and communicate complex experimental setups, a skill I’ve continued to apply in both academic and personal projects. Below is a picture of the laser setup I worked with:
 
-![Photo of laser setup]({{ "/assets/images/roll-lift.jpg" | relative_url }}){: .inline-image-l}
 
