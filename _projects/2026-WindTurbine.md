@@ -19,6 +19,8 @@ We added structural limits of our own, because without them the least-material d
 
 As mentioned previously, we printed 3 blades in Accura 25 and mounted them on the supplied hub on a brake that measures rotation speed, torque, and power. At wind speeds of about 4, 5, 6, and 7 m/s, we increased the brake load in small steps and recorded corresponding RPM, torque, and power until the rotor stalled. Power rose sharply with wind speed, reaching 0.686 W at 5.25 m/s, 1.76 W at 6.25 m/s, and 3.42 W at 7.15 m/s. The most useful finding was that the best-performing RPM shifted with wind speed, so no single fixed RPM was optimal. The tunnel speeds were well below our 15 m/s design condition, so our tests characterized how the blade behaves rather than confirming the model's peak prediction directly. If we iterated, we would design around tip-speed ratio instead of a fixed RPM and refine the twist and chord over the mid-to-outer span.
 
+![Best Power RPM vs Wind Speed]({{ '/assets/images/best_power_rpm_vs_wind_speed.jpg' | relative_url }})
+
 **My Contribution**
 
 I designed the experimental protocol used to evaluate our blade in the wind tunnel. This included choosing the wind speeds to test (about 4, 5, 6, and 7 m/s), defining the brake-loading procedure (stepping up the brake current in small increments and recording rotation rate, torque, and power until the rotor stalled), and deciding which measurements would let us compute power and torque curves for the blade. I also ran the tests and processed the data in MATLAB to produce the power and torque curves. This work ties the design to the physical hardware, because the experiment determines whether a model prediction can be checked against measured performance. 
